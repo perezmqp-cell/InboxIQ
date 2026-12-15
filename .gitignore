@@ -1,0 +1,29 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Google OAuth credentials
+credentials.json
+token.json
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# macOS system files
+.DS_Store
+
+
+main.py
+practice.py

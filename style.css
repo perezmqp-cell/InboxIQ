@@ -1,0 +1,59 @@
+/* ====================================
+   INBOXIQ - CUSTOM STYLES
+==================================== */
+
+/* Main application layout */
+
+.block-container {
+    max-width: 1400px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Dashboard metric cards */
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+/* Metric labels */
+
+[data-testid="stMetricLabel"] {
+    color: #64748B;
+    font-weight: 600;
+}
+
+/* Metric values */
+
+[data-testid="stMetricValue"] {
+    color: #2563FF;
+    font-weight: 700;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid #E2E8F0;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background-color: #2563FF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 24px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #1D4ED8;
+    color: #FFFFFF;
+}
